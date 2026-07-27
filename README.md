@@ -4,6 +4,7 @@
 Deep learning configuration.
 
 ## Table of Contents
+* [Windows](#windows)
 * [Linux](#linux)
 * [SSH](#ssh)
 * [MobaXterm](#mobaxterm)
@@ -26,6 +27,15 @@ Deep learning configuration.
 * [Gradio](#gradio)
 * [AI](#ai)
 * [LaTex](#latex)
+
+## Windows
+* Know common shortcuts.
+
+  ```md
+  `Ctr` + `C`/`V`/`X`: copy/paste/cut
+  `Ctr` + `Z`/`Y`/`S`: undo/redo/save
+  `Alt` + `Tab`: change between windows
+  ```
 
 ## Linux
 * Choose `Ubuntu 22.04 LTS`.
