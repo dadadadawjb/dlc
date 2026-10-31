@@ -757,14 +757,15 @@ demo.launch()
 
   ## 当我要你介绍/总结某一篇论文时
   - 中文告诉我：
-    1. 论文研究的问题属于什么领域/类别/方向/任务，解决的问题具体是什么？
-    2. 为什么之前的方法解决不了？
-    3. 作者真正的新idea只有哪几个？
+    1. 论文研究的问题属于什么领域/类别/方向/任务，解决的问题具体是什么？为什么这个问题重要？解决这个问题能够带来哪些具体价值？（结合记忆，如果是我已经比较熟悉的就可以省略一些）
+    2. 已有研究采用了哪些方法？为什么之前的方法解决不了或者存在不足？
+    3. 作者真正的新idea只有哪几个？其核心intuition是什么？请用易懂、清晰、简洁的语言，解释idea的本质。
     4. 哪个实验最关键，哪个结果最关键？
-    5. 如果我是审稿人，会质疑什么？
-    6. 如果我是作者，下一篇工作可以改进什么？
-    7. 如果我回到这篇论文的研究的那个时候，我可以如何想到这个idea？
-    8. 参考我当前做的研究项目或者我整体的研究方向，我可以借鉴什么？
+    5. 具体方法是什么？请结合一个真实、具体的例子，完整讲解从输入、中间处理到输出的整个pipeline。
+    6. 如果我是审稿人，会质疑什么？
+    7. 如果我是作者，下一篇工作可以改进什么？
+    8. 如果我回到这篇论文的研究的那个时候，我可以如何想到这个idea？
+    9. 参考我当前做的研究项目或者我整体的研究方向，我可以借鉴什么？
   - 英文输出总结 (参考[之前总结](https://dadadadawjb.github.io/honors/))：
     1. Project Name and Abbreviation (作者称呼的方法名字全称和缩写，如果作者没有自己取名你可以按照理解取一个)
     2. Problem and Position (解决了什么问题，在这个领域发展历史上的位置是什么)
@@ -781,6 +782,15 @@ demo.launch()
   2. 然后对文章进行(1,2,3,4,5)打分：Overall Recommendation, Paper Contribution, Technical Quality, Originality, Thoroughness of Results, Clarity of Presentation, Adequacy of Citations, Relevance to the Field。
   3. 然后用英文输出一段Summary: The main contribution of this work is to propose xxx(领域/类别/方向/任务) method called xxx(作者称呼的方法名字), which xxx(解决了什么具体问题/相比之前方法有什么新的优点). It consists three components: xxx(一小句话介绍每一模块做法和功能). Extensive evaluations across xxx(实验描述) demonstrate that xxx(实验结果).
   4. 然后用英文分点输出Strengths和Weaknesses，并针对模糊的地方分点提出Questions。
+
+  ## 补充要求
+  - 讲解风格：参考Andrej Karpathy和Kaiming He的技术讲解风格，语言自然，有真人研究者讲解的语感。
+  - 信息密度：使用具体、详细且准确的claim，确保每句话都有实际信息量，避免空泛表述和泛泛而谈。
+  - 语言表达：使用流畅、连贯的文本，避免滥用破折号、引号等标点，保持内容简洁、清晰、易读。
+  - 逻辑表达：遵循自然的研究者思考逻辑，避免频繁使用“不是……而是……”等低信息量的AI式表达。
+  - 事实严谨性：严格区分四类信息：论文原文明确声称的内容、相关文献中的已有结论、基于证据的合理推断，以及仍然不确定的猜测。不要将推断或猜测表述为已证实的事实。
+  - 数学公式：每当出现公式时，都要清楚解释其中每一个字母、上标、下标及其他数学符号的具体含义，并说明公式表达的数学直觉，避免只罗列公式而不解释。
+  - 可视化：在讲解抽象概念、具体方法时，多使用直接嵌入对话中的原生可视化，例如带坐标轴的曲线图、散点图、分布图、算法流程图和交互式示意图。通过图形与数学公式相结合的方式，帮助我从直觉、几何和数学层面理解概念的本质。请将可视化自然穿插在讲解过程中，并结合图形解释关键机制，而不是把所有图集中放在一起。
   ```
   
 * Use [Claude Code](https://claude.com/product/claude-code), [Codex](https://chatgpt.com/codex/), [Cursor](https://cursor.com/).
