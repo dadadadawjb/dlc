@@ -15,6 +15,7 @@ Deep learning configuration.
 * [Uv](#uv)
 * [Vim](#vim)
 * [Tmux](#tmux)
+* [Makefile](#makefile)
 * [Python](#python)
 * [PyTorch](#pytorch)
 * [Seed](#seed)
@@ -421,6 +422,32 @@ Deep learning configuration.
   [ctrl]+[b] [%] # vertically split pane
   [ctrl]+[b] [up]/[down]/[left]/[right] # change to other pane
   ```
+
+## Makefile
+```make
+CXX = c++
+CXXFLAGS = -Wall -Wextra -std=c++17
+
+hello: hello.cpp
+	$(CXX) $(CXXFLAGS) hello.cpp -o hello
+
+.PHONY: world
+world: build/world
+build/world: world.cpp world.h
+	mkdir -p build
+	$(CXX) $(CXXFLAGS) world.cpp -o build/world
+
+.PHONY: proto
+proto: hello.pb.cc hello.pb.h
+hello.pb.cc hello.pb.h &: hello.proto
+	protoc --cpp_out=. hello.proto
+
+.PHONY: run clean
+run: hello
+	./hello
+clean:
+	rm -f hello
+```
 
 ## Python
 * Choose `Python 3.10`.
